@@ -8,6 +8,9 @@ repository = "https://github.com/SuperInstance/lau-sheaf-neural"
 keywords = ["sheaf", "neural-network", "graph", "topology", "gnn"]
 categories = ["science", "mathematics"]
 
+homepage = "https://github.com/SuperInstance/lau-sheaf-neural"
+documentation = "https://docs.rs/lau-sheaf-neural"
+readme = "README.md"
 [dependencies]
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 serde = { version = "1", features = ["derive"] }
